@@ -127,7 +127,6 @@ in
       # writing  {{
       vim-pencil
       vimwiki
-      render-markdown-nvim
       live-preview-nvim
 
       # neotest{{
