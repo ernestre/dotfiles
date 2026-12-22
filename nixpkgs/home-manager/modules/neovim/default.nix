@@ -23,12 +23,16 @@ in
   programs.neovim = {
     enable = true;
     vimAlias = true;
-    withNodeJs = true;
+
+    withNodeJs = false;
+    withRuby = false;
+    withPython3 = true;
+    sideloadInitLua = true;
 
     # package = pkgsUnstable.neovim-unwrapped;
 
     extraPackages = with pkgs; [
-      pkgsUnstable.tree-sitter
+      tree-sitter
 
       # nix
       nixd
